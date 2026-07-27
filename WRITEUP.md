@@ -79,4 +79,4 @@ Full harness, corpus generator, and before/after numbers (clean-room
 reproduction, no proprietary code — the real app this is modelled on is
 private):
 
-**[repo link — add once pushed]**
+**https://github.com/najeewalker1-ctrl/rag-recall-evals**
